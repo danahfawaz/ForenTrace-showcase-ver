@@ -24,6 +24,28 @@ English · العربية · Light · Dark · Desktop · Phone
 
 ---
 
+## Meet ForenTrace in one minute
+
+<div align="center">
+
+<a href="video/forentrace-in-a-minute.mp4"><img src="screenshots/intro-video-poster.jpg" alt="Watch: ForenTrace in one minute (Arabic intro video, 1:12)" width="900"></a>
+
+<sub>Click to watch the intro video (Arabic, 1:12).</sub>
+
+</div>
+
+How ForenTrace works, in five steps:
+
+1. **Pick a case** from the library, from a warm-up puzzle to advanced investigations.
+2. **Choose your role.** Solo, you play every role yourself. In a group, each member takes one role: case lead, collector, custodian or examiner, with chain of custody between them.
+3. **Examine the evidence.** Every piece teaches a skill, from camera stills to access logs.
+4. **Write your report** and submit it.
+5. **Get your evaluation:** a score, what you did well, what was weak, and how to improve.
+
+> **فيديو تعريفي بالعربي يشرح ForenTrace في دقيقة:** اختر قضية، اختر دورك في التحقيق، افحص الأدلة، قدّم تقريرك، واستلم تقييمك. التحدي مو في قراءة دليل واحد، التحدي في ربط الأدلة ببعض للوصول إلى استنتاج.
+
+---
+
 ## Can you solve it? The missing birthday cake
 
 Every new investigator starts here. It is a 15-minute puzzle that anyone can solve, even with zero tech background, and it teaches the whole ForenTrace way of working.
