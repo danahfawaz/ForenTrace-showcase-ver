@@ -26,11 +26,11 @@ English · العربية · Light · Dark · Desktop · Phone
 
 ## Meet ForenTrace in one minute
 
+https://github.com/user-attachments/assets/344c26d1-c197-46be-be04-5aaa93e57849
+
 <div align="center">
 
-<a href="video/forentrace-in-a-minute.mp4"><img src="screenshots/intro-video-poster.jpg" alt="Watch: ForenTrace in one minute (Arabic intro video, 1:12)" width="900"></a>
-
-<sub>Click to watch the intro video (Arabic, 1:12).</sub>
+<sub>The intro video (Arabic, 1:12).</sub>
 
 </div>
 
