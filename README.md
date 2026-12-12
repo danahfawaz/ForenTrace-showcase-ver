@@ -12,6 +12,12 @@ English · العربية · Light · Dark · Desktop · Phone
 
 <br>
 
+https://github.com/user-attachments/assets/344c26d1-c197-46be-be04-5aaa93e57849
+
+<sub>ForenTrace in one minute: the intro video (Arabic, 1:12).</sub>
+
+<br><br>
+
 <img src="screenshots/demo.gif" alt="Solving a ForenTrace case: reading the door log, answering, recording a finding, opening the camera picture, building the timeline and getting the score" width="900">
 
 <sub>A real run of the warm-up case, start to finish.</sub>
@@ -24,17 +30,9 @@ English · العربية · Light · Dark · Desktop · Phone
 
 ---
 
-## Meet ForenTrace in one minute
+## How ForenTrace works
 
-https://github.com/user-attachments/assets/344c26d1-c197-46be-be04-5aaa93e57849
-
-<div align="center">
-
-<sub>The intro video (Arabic, 1:12).</sub>
-
-</div>
-
-How ForenTrace works, in five steps:
+Five steps, from opening a case to getting your score:
 
 1. **Pick a case** from the library, from a warm-up puzzle to advanced investigations.
 2. **Choose your role.** Solo, you play every role yourself. In a group, each member takes one role: case lead, collector, custodian or examiner, with chain of custody between them.
@@ -42,7 +40,7 @@ How ForenTrace works, in five steps:
 4. **Write your report** and submit it.
 5. **Get your evaluation:** a score, what you did well, what was weak, and how to improve.
 
-> **فيديو تعريفي بالعربي يشرح ForenTrace في دقيقة:** اختر قضية، اختر دورك في التحقيق، افحص الأدلة، قدّم تقريرك، واستلم تقييمك. التحدي مو في قراءة دليل واحد، التحدي في ربط الأدلة ببعض للوصول إلى استنتاج.
+> **آلية ForenTrace باختصار:** اختر قضية، اختر دورك في التحقيق، افحص الأدلة، قدّم تقريرك، واستلم تقييمك. التحدي مو في قراءة دليل واحد، التحدي في ربط الأدلة ببعض للوصول إلى استنتاج.
 
 ---
 
