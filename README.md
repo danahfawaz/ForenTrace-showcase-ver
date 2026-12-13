@@ -14,19 +14,14 @@ Open a case, examine the evidence, answer the questions, build the timeline and 
 
 English · العربية · Light · Dark · Desktop · Phone
 
-<br>
+</div>
 
 https://github.com/user-attachments/assets/344c26d1-c197-46be-be04-5aaa93e57849
 
+<div align="center">
+
 <sub>ForenTrace in one minute: the intro video (Arabic, 1:12).</sub>
 
-<br><br>
-
-<img src="screenshots/demo.gif" alt="Solving a ForenTrace case: reading the door log, answering, recording a finding, opening the camera picture, building the timeline and getting the score" width="900">
-
-<sub>A real run of the warm-up case, start to finish.</sub>
-
-</div>
 <br><br>
 
 <img src="screenshots/demo.gif" alt="Solving a ForenTrace case: reading the door log, answering, recording a finding, opening the camera picture, building the timeline and getting the score" width="900">
