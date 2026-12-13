@@ -6,7 +6,11 @@
 
 Open a case, examine the evidence, answer the questions, build the timeline and write a real forensic report, with a guide beside you at every step.
 
-**[Try it live: forentrace.onrender.com](https://forentrace.onrender.com)**
+<strong>
+  <a href="https://forentrace.onrender.com">
+    Try it live: forentrace.onrender.com
+  </a>
+</strong>
 
 English · العربية · Light · Dark · Desktop · Phone
 
@@ -16,6 +20,13 @@ https://github.com/user-attachments/assets/344c26d1-c197-46be-be04-5aaa93e57849
 
 <sub>ForenTrace in one minute: the intro video (Arabic, 1:12).</sub>
 
+<br><br>
+
+<img src="screenshots/demo.gif" alt="Solving a ForenTrace case: reading the door log, answering, recording a finding, opening the camera picture, building the timeline and getting the score" width="900">
+
+<sub>A real run of the warm-up case, start to finish.</sub>
+
+</div>
 <br><br>
 
 <img src="screenshots/demo.gif" alt="Solving a ForenTrace case: reading the door log, answering, recording a finding, opening the camera picture, building the timeline and getting the score" width="900">
